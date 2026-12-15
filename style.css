@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    margin: 2rem 0;
+    color: #2688D9;
+    font-size: 2.5rem;
+}
+
+p {
+    font-size: 2rem;
+    margin: 1rem 0;
+    color: aliceblue;
+}
+
+
+.gameBody {
+    height: 100vmin;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.747), rgba(0, 0, 0, 0.82)), url(ticTacToe.avif);
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    height: 70vmin;
+    width: 70vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: space-between;
+    gap: 0.5vmin;
+}
+
+.box {
+    height: 22vmin;
+    width: 22vmin;
+    background-color: #2F556A;
+    border: none;
+    border-radius: 1.5rem;
+    font-size: 2.5rem;
+    font-weight: 900px;
+    color: #08F780;
+}
+
+#resetBtn,
+#restartBtn,
+#newGameBtn {
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 0.3rem;
+    border: none;
+    background-color: #504059;
+    color: white;
+    font-size: 1rem;
+}
+
+.winner,
+.draw {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hide {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .gameBody {
+        min-height: 100vh;
+        height: auto;
+        padding: 1rem;
+        box-sizing: border-box;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+        margin: 1rem 0;
+        text-align: center;
+    }
+
+    p {
+        font-size: 1.25rem;
+        text-align: center;
+        padding: 0 0.5rem;
+    }
+
+    .container {
+        height: 82vmin;
+        width: 82vmin;
+    }
+
+    .box {
+        height: 26vmin;
+        width: 26vmin;
+        font-size: 2rem;
+        border-radius: 1rem;
+    }
+
+    #resetBtn,
+    #restartBtn,
+    #newGameBtn {
+        padding: 0.75rem 1.25rem;
+        font-size: 0.95rem;
+    }
+}
+
+/* 2. Mobile Landscape & Small Tablets (481px to 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+    .gameBody {
+        min-height: 100vh;
+        height: auto;
+        padding: 1.5rem;
+        box-sizing: border-box;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+        margin: 1.25rem 0;
+        text-align: center;
+    }
+
+    p {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+
+    .container {
+        height: 75vmin;
+        width: 75vmin;
+    }
+
+    .box {
+        height: 23.5vmin;
+        width: 23.5vmin;
+        font-size: 2.25rem;
+        border-radius: 1.25rem;
+    }
+}
+
+/* 3. Tablets & Small Laptops (769px to 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .gameBody {
+        min-height: 100vh;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    p {
+        font-size: 1.85rem;
+    }
+
+    .box {
+        font-size: 3rem;
+    }
+}
