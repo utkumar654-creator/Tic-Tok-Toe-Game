@@ -5,7 +5,8 @@
 
 h1 {
     margin: 2rem 0;
-    color: #2688D9;
+    color: #00f5ff;
+    text-shadow: 0 3px 8px rgba(0, 0, 0, 0.9);
     font-size: 2.5rem;
 }
 
@@ -46,6 +47,7 @@ p {
     font-size: 2.5rem;
     font-weight: 900px;
     color: #08F780;
+    transition: transform 0.2s ease;
 }
 
 #resetBtn,
@@ -58,6 +60,13 @@ p {
     background-color: #504059;
     color: white;
     font-size: 1rem;
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.9);
 }
 
 .winner,

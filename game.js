@@ -25,10 +25,12 @@ const winPatterns = [
 boxes.forEach((box) => {
     box.addEventListener("click", () => {
         if (playerX) {
+            box.style.color = "#1ad91a"
             box.innerText = "X";
             playerX = false;
         }
         else {
+            box.style.color = "#da1515";
             box.innerText = "O";
             playerX = true;
         }
@@ -43,15 +45,17 @@ const checkWinner = () => {
         let pos1 = boxes[pattern[0]].innerText;
         let pos2 = boxes[pattern[1]].innerText;
         let pos3 = boxes[pattern[2]].innerText;
-        
-        if(pos1 != "" && pos2 != "" && pos3 != "") {
-            if(pos1 === pos2 && pos2 === pos3) {
+
+        if (pos1 != "" && pos2 != "" && pos3 != "") {
+            if (pos1 === pos2 && pos2 === pos3) {
                 showWinner(pos1);
+                return;
             }
-            else if (count === 9) {
-                drawGame();
-            }
+
         }
+    }
+    if (count === 9) {
+        drawGame();
     }
 };
 
