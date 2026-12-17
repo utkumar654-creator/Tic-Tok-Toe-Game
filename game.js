@@ -83,7 +83,7 @@ const resetGame = () => {
     winner.classList.add("hide");
     draw.classList.add("hide");
     container.classList.remove("hide");
-    resetBtn.classList.add("hide");
+    resetBtn.classList.remove("hide");
 };
 
 newGameBtn.addEventListener("click", resetGame);
